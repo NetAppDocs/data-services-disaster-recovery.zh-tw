@@ -36,14 +36,15 @@ Disaster Recovery 支援下列保護目標：
 * AWS 上的 VMware Cloud (VMC) 以及適用Amazon FSx for NetApp ONTAP
 
 
+對於 NetApp Console ，災難恢復支援內部部署和雲端組態。對於 NetApp Console 本機，災難恢復僅支援內部部署到內部部署的組態。
+
 .Disaster Recovery 支援哪些資料存放區類型？
 針對 VMware 工作負載，NetApp Disaster Recovery 支援下列資料存放區類型：
 
 * 託管於 ONTAP 叢集上 ONTAP FlexVol® Volume 的 NFS 資料存放區
 * 使用 iSCSI 或 FC 協定的 VMware vSphere 虛擬機器檔案系統 (VMFS) 資料存儲
+* 對於 Kubernetes 工作負載，Disaster Recovery 可保護透過 NetApp Trident on ONTAP 儲存設備佈建的持續性 Volume。
 
-
-對於 Kubernetes 工作負載，Disaster Recovery 可保護透過 NetApp Trident on ONTAP 儲存設備佈建的持續性 Volume。
 
 
 
@@ -51,12 +52,13 @@ Disaster Recovery 支援下列保護目標：
 == 授權與成本
 
 .災難恢復有哪些授權選項？
-災難恢復提供以下授權選項：
+災難恢復支援兩種授權選項：
 
-* 30 天免費試用（試用期間不設容量限制）
-* 透過 Amazon Web Services （AWS） Marketplace、Azure Marketplace 或 Google Cloud Marketplace 隨用隨付 （PAYGO） 訂閱
-* 自帶授權 (BYOL)，即 NetApp 授權文件 (NLF)，您可從 NetApp 銷售代表取得，並使用授權序號在 NetApp Console 中啟動
+* 來自大型公有雲市場的隨用隨付（PAYGO）訂閱，僅適用於 NetApp Console 部署。
+* 自帶授權（BYOL），這是一種 NetApp 授權檔案（NLF），您可以從您的 NetApp 銷售代表處取得，並在 NetApp Console 中使用授權序號來啟動。NetApp Console 本機部署需要 BYOL 授權。它們也適用於 NetApp Console 部署。
 
+
+災難恢復另外提供 30 天的免費試用。試用期間不設容量限制。
 
 災難恢復費用是根據來源站台上資料存放區的已使用容量計算，前提是至少有一個 VM 或 Kubernetes 資源具有複寫計劃。
 
@@ -74,14 +76,16 @@ Disaster Recovery 支援下列保護目標：
 == 支援的環境和基礎架構
 
 .災難恢復支援哪些基礎架構拓撲結構？
-Disaster Recovery 支援下列拓撲：
+NetApp Console 部署中的災難恢復支援下列拓撲：
 
-* 混合雲端災難恢復方案，可將內部部署 VMware 加上 ONTAP 資料中心複寫至基於 VMware Cloud on AWS 或 Amazon Elastic VMware Service (EVS) 和 Amazon FSx for NetApp ONTAP 的 AWS 災難恢復基礎架構
+* 混合雲端災難恢復，可將內部部署 VMware 加上 ONTAP 資料中心複寫至基於 VMware Cloud on AWS 或 Amazon Elastic VMware Service （EVS） 和 Amazon FSx for NetApp ONTAP 的 AWS 災難恢復基礎架構
 * 將內部部署 VMware 加上 ONTAP vCenter 複寫至另一個內部部署 VMware 加上 ONTAP vCenter 的私有雲災難恢復
-* 雲端災難恢復 （Cloud DR） 可將基於 VMware Cloud on AWS 或 EVS 的 AWS 災難恢復基礎架構複寫到另一個使用 FSx for NetApp ONTAP 的 AWS 災難恢復基礎架構。
-* 混合雲端災難恢復方案，將內部部署 VMware 加上 ONTAP 資料中心複寫至以 Google Cloud VMware Engine 和 Google Cloud NetApp Volumes 為基礎的 Google Cloud 災難恢復基礎架構
-* 使用 Trident 管理的 ONTAP 儲存設備在叢集間進行 Kubernetes 到 Kubernetes 災難恢復
+* 雲端災難恢復，可使用 FSx for NetApp ONTAP 將以 VMware Cloud on AWS 或 EVS 為基礎的 AWS 災難恢復基礎架構複寫至另一個以 AWS 為基礎的災難恢復基礎架構
+* 將內部部署 VMware 與 ONTAP 資料中心複寫至以 Google Cloud VMware Engine 和 Google Cloud NetApp Volumes 為基礎之 Google Cloud DR 基礎架構的混合雲災難恢復
+* 使用 Trident 代管的 ONTAP 儲存設備在叢集之間的 Kubernetes 到 Kubernetes 災難恢復
 
+
+對於 NetApp Console 本機，災難恢復僅支援內部部署到內部部署的災難恢復。
 
 
 
@@ -105,6 +109,9 @@ Disaster Recovery 支援下列拓撲：
 控制台代理程式是一個軟體元件，可讓 NetApp Console 與您的 ONTAP 儲存設備和 VMware vCenter 叢集或 Kubernetes 叢集進行通訊。它是災難恢復正常運作所必需的。此代理程式位於您的私人網路（內部部署資料中心或雲端 VPC）中，並與您的 ONTAP 儲存設備執行個體和 vCenter 叢集或 Kubernetes 叢集進行通訊。
 
 對於內部部署到內部部署的災難恢復，請在災難恢復站台安裝內部部署 Console 代理程式。對於內部部署到 AWS，請在您的 AWS VPC 中安裝適用於 AWS 的 Console 代理程式。來源和目的地 vCenter 叢集或 Kubernetes 叢集皆應使用相同的 Console 代理程式。災難恢復僅適用於標準模式代理程式部署。
+
+
+NOTE: NetApp Console 本機部署不需要 Console 代理程式。
 
 .Kubernetes 叢集在受到保護之前需要具備哪些條件？
 每個 Kubernetes 叢集都必須安裝 NetApp Trident、設定 ONTAP 後端和儲存設備類別，並安裝 Volume 快照 CRD 和控制器。應用程式必須使用透過 Trident 儲存設備類別佈建的持續性 Volume。將 Kubernetes 叢集新增為站台時，災難恢復功能會引導您在該叢集上安裝和註冊 Trident Protect。如需逐步命令和驗證檢查，請參閱 link:task-kubernetes-requirements.html["Kubernetes 叢集的災難恢復需求"]。

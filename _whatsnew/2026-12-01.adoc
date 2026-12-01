@@ -1,0 +1,14 @@
+= NetApp Console 本地支援
+:allow-uri-read: 
+
+
+
+
+[[netapp-console-local-support]]
+=== NetApp Console 本地支援
+
+NetApp Disaster Recovery 現在受 NetApp Console local 支援。NetApp Console local 運作於您自己的基礎架構中，因此您的團隊可以控制部署、連線和日常營運。
+
+使用 NetApp Console local，您可以執行內部部署到內部部署的災難恢復，而無需部署 Console 代理程式。
+
+若要開始使用 NetApp Console 本機，請參閱 link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html["本機安裝 NetApp Console"^]。如需災難恢復的特定需求，請參閱 link:https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-intro.html["了解災難恢復"^]。

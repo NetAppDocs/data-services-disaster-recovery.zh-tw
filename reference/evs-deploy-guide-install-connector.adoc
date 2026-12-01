@@ -14,6 +14,9 @@ NetApp Console 代理程式可讓您將 NetApp Console 部署連接到基礎架�
 對於災難恢復，這些行動會使用各服務的原生 API 來協調 VMware vCenter 叢集與 ONTAP 儲存設備執行個體，為在內部部署位置執行的正式作業 VM 提供保護。雖然 Console 代理程式可以安裝在您的任何網路位置，但我們建議將 Console 代理程式安裝在災難恢復站台以進行災難恢復。安裝在災難恢復站台可確保在主要站台發生故障時，NetApp 主控台 UI 能維持其與 Console 代理程式的連線，並能協調該災難恢復站台內的恢復程序。
 
 
+NOTE: 對於 NetApp Console 本機，不需要 Console 代理程式。
+
+
 
 [[installation]]
 == 安裝

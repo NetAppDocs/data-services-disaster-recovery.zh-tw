@@ -26,7 +26,8 @@ summary: 在災難恢復中管理 AppVaults 可讓您審查您的 AppVaults 的�
 .步驟
 . 在災難恢復中，從側邊欄選擇 *設定*。
 . 在 AppVault 卡片中，選擇 *+ 新增 AppVault*。
-. 輸入 *Name*，然後選擇 AppVault 應連接的 *Console agent*。
+. 請為 AppVault 輸入 *名稱*。
+. 對於 NetApp Console 部署，請選擇 AppVault 應連線的 *Console 代理程式*。對於本機 NetApp Console，不需要 Console 代理程式。
 . 選擇用於託管 *AppVault* 的雲端 *Provider*。
 . 根據所選供應商，NetApp Disaster Recovery 會填入已配置的雲端訂閱。
 +

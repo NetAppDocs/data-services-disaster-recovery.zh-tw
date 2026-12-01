@@ -155,8 +155,6 @@
   <block id="0b9c6eef4e3d3a222eb04e910d252339" category="section-title">授權</block>
   <block id="924cc6eaf82618251de609e2689ed733" category="paragraph">您可以使用以下許可證類型：</block>
   <block id="63f202b7fcd80e9277a9e585cd35c7ae" category="list-text">註冊 30 天免費試用。</block>
-  <block id="c6f69d5df53a010be34f1bdca81f2d34" category="list-text">自帶授權 (BYOL)，即您從NetApp銷售代表取得的NetApp授權文件 (NLF)。您可以使用許可證序號在NetApp Console中啟動 BYOL。</block>
-  <block id="f32471ef823f660bfa852ce10e9e5843" category="paragraph">所有NetApp資料服務的授權均透過NetApp Console中的訂閱進行管理。設定 BYOL 後，您可以在控制台中看到該服務的有效授權。</block>
   <block id="5ea3b0a3d2edc96d5ac390dd8d481432" category="paragraph">您可以隨時購買許可證，並且在 30 天試用期結束之前不會向您收費。</block>
   <block id="7599cfdf730a164b0625ccc661508efa" category="list-text">該服務還允許您將虛擬機器故障還原到原始來源位置。</block>
   <block id="a6d3ce8aba8914f5380d164c99d7dab0" category="list-text">您可以在不中斷原始虛擬機器的情況下測試災難復原故障轉移流程。此測試透過建立磁碟區的FlexClone將虛擬機器還原到隔離網路。</block>
@@ -187,33 +185,20 @@
   <block id="325aecd30f422d3052f14c25250caf12" category="list-text">*復原點目標 (RPO)*：發生災難時可接受的最大資料遺失量。  RPO 在複製計劃的資料複製頻率或複製計劃中定義。</block>
   <block id="be2e75d3289741b6da261571f9377091" category="summary">使用NetApp Disaster Recovery，您可以使用不同的授權計劃，包括免費試用、按需付費訂閱或自帶授權。</block>
   <block id="6fb21aa5ad614d3da3c4d910339be1a1" category="inline-link-macro">了解NetApp Disaster Recovery中的使用者角色和權限</block>
-  <block id="7f2210756be2a83d832be1ebb9b06adf" category="list-text">購買 Amazon Web Services (AWS) Marketplace 或 Microsoft Azure Marketplace 的即用即付 (PAYGO) 訂閱。</block>
   <block id="4e33b7dde110d702aea770ac0e58ff70" category="inline-link-macro">了解有關訂閱的更多信息</block>
-  <block id="e23539b066371b4dcfdd50b7d80417d8" category="paragraph">免費試用結束或許可證到期後，您仍然可以在服務中執行以下操作：</block>
   <block id="9a0514da0283645471837a7dd9cdd00a" category="list-text">查看任何資源，例如工作負載或複製計劃。</block>
   <block id="1868701c43ed8ccfa46dc8fe93f4252f" category="list-text">刪除任何資源，例如工作負載或複製計劃。</block>
   <block id="1594f78ebbb281f7b5359eb6d2b89912" category="list-text">執行在試用期間或許可證下建立的所有計劃操作。</block>
-  <block id="b22e0a0c145eff4bd34bc6c46894b2a1" category="section-title">使用 30 天免費試用版嘗試</block>
   <block id="88c474e49a0cbbc7ef17d052040cd008" category="admonition">試用期間不實施任何容量限制。</block>
-  <block id="dd8751ceddb247aced4307ca6fddff51" category="paragraph">試用期結束後，若要繼續，您需要購買 BYOL 授權或 PAYGO AWS 訂閱。您可以隨時獲得許可證，並且在試用期結束之前不會向您收費。</block>
   <block id="f37d436fdc8600ce24709a8f4435ec79" category="paragraph">在試用期間，您可以使用全部功能。</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">步驟</block>
   <block id="eaa52b724e772dfe312f572ca020bc0e" category="list-text">登入<block ref="d6205946f936217747639e85e1340e8f" category="inline-link-rx"></block>。</block>
   <block id="dda714f6331b59ada1b0fc52851dd3e1" category="list-text">從NetApp Console左側導覽中，選擇 *保護* &gt; *災難復原*。</block>
   <block id="04f45bf7defd11ead0b4c56cf8c3f371" category="paragraph">如果這是您第一次登入此服務，則會出現登入頁面。</block>
-  <block id="d2898ede4dd2058939d6e98d118ac9fa" category="list-text">如果您尚未為其他服務新增控制台代理，請新增一個。</block>
   <block id="91e534d044a3d9c6a1c8575f89e73c9b" category="inline-link">了解控制台代理</block>
-  <block id="919574c2e1cf45885dfdded4236ff487" category="section-title">試用期結束後，透過其中一個市場訂閱</block>
-  <block id="bcf9676a0e10268566bde64408935a14" category="paragraph">免費試用結束後，您可以從NetApp購買許可證，也可以透過 AWS Marketplace 或 Microsoft Azure Marketplace 訂閱。此過程提供瞭如何在其中一個市場中直接訂閱的高級概述。</block>
   <block id="d54ccf88bc5eb0a90680898e52b66685" category="list-text">選擇*在 AWS Marketplace 中訂閱*或*在 Azure Marketplace 中訂閱*。</block>
   <block id="69351db009ad4b6cb7d230b4c8b9fe27" category="inline-link-macro">詳細了解如何使用NetApp Console管理訂閱</block>
-  <block id="ee6d03e51dd7b0fc10c6b3c8fcab3718" category="section-title">試用結束後，透過NetApp購買 BYOL 許可證</block>
-  <block id="b9ef842238fa8d82db6b7559f33adc6c" category="paragraph">試用結束後，您可以透過NetApp銷售代表購買授權。</block>
-  <block id="6c91d60fe9654fb65360592ac8d4e690" category="paragraph">如果您自帶許可證 (BYOL)，設定包括購買許可證、取得NetApp許可證文件 (NLF) 以及將許可證新增至NetApp Console。</block>
-  <block id="6a2741e1bf15e5399236487df9335e92" category="inline-link">了解如何使用NetApp Console新增許可證</block>
-  <block id="756a96ce8c3b6dda4a9b7e72f55d1e13" category="section-title">許可證到期時更新</block>
   <block id="a274f4d4670213a9045ce258c6c56b80" category="inline-link">通知</block>
-  <block id="d328601196a0fd3429ae19dd5f6b8276" category="inline-link">了解如何使用NetApp Console更新許可證</block>
   <block id="2c6b9011807f7d1e8a37a31be26bb7c0" category="list-text">在下拉詳細資料中，選擇*結束免費試用*。</block>
   <block id="fc145d0284ba4e60c3b5f315355ac505" category="inline-image-macro">結束免費試用頁面</block>
   <block id="be94b7e6fbf892064754b145ecdeb994" category="paragraph"><block ref="be94b7e6fbf892064754b145ecdeb994" category="inline-image-macro-rx" type="image"></block></block>
@@ -304,7 +289,6 @@
   <block id="07b0eade4402d209b5dbe587a8ad3f6f" category="inline-link">在 AWS 上部署和配置虛擬化環境</block>
   <block id="2eccc2b2612ae991619a18b34919d843" category="paragraph">若要在 AWS 上設定 VMware Cloud 環境，請依照<block ref="0faddedbfeb6e9d451b742468dbfc158" category="inline-link-rx"></block>. 指示燈群集還可用於災難復原目的。</block>
   <block id="cb38b39495aded16d3565297386a9c9e" category="section-title">私有雲</block>
-  <block id="2d5173c44bed7d94e4a1a4c7f08085be" category="paragraph">對於本機到本機的情況，請在其中一個實體網站安裝控制台代理程式。</block>
   <block id="83e6b7ed81269663eb0d7ec5dd6eaa2e" category="section-title">為本地到本地保護做好準備</block>
   <block id="b2deae88b1a0357caaa51258ab1694e1" category="list-text">ONTAP儲存</block>
   <block id="24ce04d9d885f21cf716792277112054" category="list-text">確保您擁有ONTAP憑證。</block>
@@ -612,7 +596,6 @@
   <block id="aeff777298ac795cfadbc14e574716f0" category="paragraph">有時， NetApp Console無法發現Amazon FSx for NetApp ONTAP叢集。這可能是因為 FSx 憑證不正確。</block>
   <block id="cd3c7f52a188a682eee14ab69b14b618" category="paragraph">*解決方法*：在NetApp Console中新增Amazon FSx for NetApp ONTAP集群，並定期刷新集群以顯示任何變更。</block>
   <block id="4abf0577f3f5e02a03a3f7f622f92917" category="paragraph">如果需要從NetApp Disaster Recovery中刪除ONTAP FSx 集群，請完成以下步驟：</block>
-  <block id="30c421e393d5aa57d14a1f76bca8f48f" category="list-text">在NetApp Console代理程式中，使用雲端提供者的連線選項，連接到控制台代理程式運行的 Linux VM，使用<block ref="8a101e578f40cd60390b7bf862cd4130" prefix=" " category="inline-code"></block>命令。</block>
   <block id="9f4c815c2ac6282475b2ac5c847609a7" category="inline-link">管理現有的控制台代理</block>
   <block id="96aeb70e42c22a98a839a95da74bd7cb" category="list-text">在NetApp Console系統頁面中，再次新增Amazon FSx for ONTAP系統並提供 FSx 憑證。</block>
   <block id="827b8bb0e0d78845a402f73585acad5c" category="inline-link">建立Amazon FSx for NetApp ONTAP檔案系統</block>
@@ -1193,7 +1176,6 @@
   <block id="e64b87421bcdfea630f17affd0f556c0" category="paragraph">有關詳細信息，請參閱<block ref="3e814dc0810571f12f20160040a8a04b" category="inline-link-rx"></block>。</block>
   <block id="21ec54e8fa286f966369a08c489ae5fa" category="paragraph">有關NetApp Disaster Recovery智慧代理的更多信息，請參閱<block ref="820c3eb457916fa58a4c11f592fa4b9c" category="inline-link-rx"></block>。</block>
   <block id="6cdbb0f5e24518e290be78d5087326d9" category="paragraph">有關NetApp Console中常規代理設定的更多信息，請參閱<block ref="ee748f633e32a464408350c15b5a4a4d" category="inline-link-rx"></block>。</block>
-  <block id="6fb6ea5db25971f01c5b56b2d1293a99" category="paragraph">看<block ref="5a3087a2b114066de4e4955d8182a972" category="inline-link-rx"></block>。</block>
   <block id="ebb3e9d9870ecf428a0b48a6447c51af" category="paragraph">有關詳細信息，請參閱<block ref="3699cc08be4a1997a50967db5ff8a709" category="inline-link-rx"></block>。</block>
   <block id="3964efa0939093eca0bac611eeb1782b" category="paragraph">有關如何在站點中包含子網映射的詳細信息，請參閱<block ref="3699cc08be4a1997a50967db5ff8a709" category="inline-link-rx"></block>。</block>
   <block id="d95f27e12b72826e0000aff7eb4934ca" category="paragraph">有關詳細信息，請參閱<block ref="5b36581a8c5714c490f4a04bda49832a" category="inline-link-macro-rx"></block>。</block>
@@ -1204,12 +1186,8 @@
   <block id="eccf4b156fba5109ca6b1ef2be2fd64e" category="paragraph">NetApp Disaster Recovery現在支援使用Google Cloud NetApp Volumes的 Google Cloud VMware Engine 進行遷移、故障轉移、故障復原和測試作業。這種整合實現了本地環境和 Google Cloud 之間的無縫災難復原工作流程。</block>
   <block id="7984e947265cc8b94c06702adbf28865" category="inline-link-macro">限制</block>
   <block id="3c56503a9f48478890ac41e17395c762" category="list-text">Google Cloud VMware Engine (GCVE) 與Google Cloud NetApp Volumes</block>
-  <block id="1a90436cad6b2c834a6f0bf4b63bb676" category="paragraph">詳細了解<block ref="185be9890bef04443cd0fba90b4aff11" category="inline-link-rx"></block>。</block>
-  <block id="395a0c83d18cd49c5468e19cda311fa7" category="paragraph">若要新增控制台代理，請參閱<block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>。</block>
   <block id="eb90be323cff385f058b6740db7ea9b1" category="paragraph">您可以在NetApp Console訂閱頁面查看訂閱詳細資訊。<block ref="cfbd6da620b5229d14162ae0313e9c37" category="inline-link-macro-rx"></block>。</block>
-  <block id="8a6e25252289a1daedac4f0edba496da" category="paragraph"><block ref="d5b487b8647d589ee708465fa8f6ee1a" category="inline-link-rx"></block>。</block>
   <block id="6b12a212016aaf0720b69178e6a86c8c" category="admonition">此訊息也會出現在NetApp Console和<block ref="2355a5350c49a10d2ea41458fca03a98" category="inline-link-rx"></block>。</block>
-  <block id="5ac6ac982b7e70ea7339a4a3b33bf830" category="paragraph"><block ref="e9f92cb99927db4b051f21efde07f04c" category="inline-link-rx"></block>。</block>
   <block id="58da51d642fdf90e20b6bc81ffd17071" category="cell">使用Google Cloud NetApp Volumes 的Google Cloud VMware Engine</block>
   <block id="c16627d554485432d2c775a2396d8ad6" category="section-title">Google Cloud 的先決條件與注意事項</block>
   <block id="8c9cabeb12945e6dfce2d25647e6e557" category="list-text">同步 API，用於將快照從本機儲存傳輸到Google Cloud NetApp Volumes。</block>
@@ -1697,7 +1675,6 @@
   <block id="7c8360c623f72c87d137fe47ca588b37" category="list-text">在另一列中，檢視選取的資源群組。</block>
   <block id="bad89bf47ba4744f9ff7e353a9ef6c29" category="list-text">為每個資源群組中的每個命名空間選擇命名空間對應。根據預設，NetApp Disaster Recovery 會選擇與來源相同的目標。您可以在目的地叢集中選擇不同的命名空間。</block>
   <block id="c1b3f13568e3ebabe7652fbf9be2a874" category="list-text">為每個資源群組指定儲存類別對應。儲存類別必須連結至與來源環境對等的 ONTAP 儲存 VM。如果您未指定儲存類別、則會使用叢集上的預設儲存類別。</block>
-  <block id="f57e34b9733857c90f118e2860fdc560" category="list-text">輸入 *Name*，然後選擇 AppVault 應連接的 *Console agent*。</block>
   <block id="aefecf255872cb18999d61ebae9d0cdc" category="list-text">選擇用於託管 *AppVault* 的雲端 *Provider*。</block>
   <block id="7174ea6988f438d85266f06a4d178a79" category="list-text">選取 **Add**。</block>
   <block id="38024e76a2b64efa68a6d51d33e31f6e" category="paragraph">*網路設定* NetApp Disaster Recovery 支援豐富的 VM 網路設定選項。如果目標站點上的虛擬網路所使用的 TCP/IP 設定與來源站點上的正式作業虛擬網路不同，則可能需要變更這些設定。</block>
@@ -1726,7 +1703,6 @@
   <block id="d788b2476308b6754a77d77365caa671" category="list-text">（選用）包含任何 *Label selectors*。</block>
   <block id="f6389d8fe4b792c93b8e1fce64ca8b90" category="list-text">（可選）選擇 *+ Cluster-scoped resources* 以新增未限定於命名空間的資源。如果選擇此選項，請選擇 *Group*、*Version*、*Kind*，並可選擇性地新增任何標籤選擇器。選擇 **Add resource**。</block>
   <block id="3bc4a4e3612ce92248802c21e699e973" category="doc">在 NetApp Disaster Recovery 中新增站點</block>
-  <block id="810cc49812caca1c98643608a0be801e" category="admonition">請確保來源端和目的端都使用相同的 NetApp Console agent。</block>
   <block id="685264f986681135349a1c43fc1cee02" category="paragraph">將站點新增至 Disaster Recovery 時，必須根據站點中的資源類型進行區分。您可以新增 vCenters 或 Kubernetes 叢集。</block>
   <block id="61abb06b6e1ebd33dc80ab11d584e408" category="list-text">在 Disaster Recovery 中，選擇側邊欄中的**站點**。</block>
   <block id="17b326dede4f07a65e6eaeed2a4d3814" category="list-text">為站點指定一個**名稱**。對於 vCenters，您還必須為站點選擇一個位置。</block>
@@ -1736,7 +1712,6 @@
   <block id="3feb9d576508e0f0d5b31b94130afff9" category="paragraph">您需要以下資訊才能將 vCenter 叢集新增至站台：</block>
   <block id="6ec607d90131ba368742b9a99a146722" category="list-text">選擇要新增 Kubernetes 叢集的網站。選擇該網站的操作選單，然後選擇 **Add cluster**。</block>
   <block id="7e592170164af97cef86b80a254c840b" category="list-text">在「網站」頁面中，選擇網站的操作選單，然後選擇 *Add vCenter*。</block>
-  <block id="ff3b9c54386661390d0a394f4a1d50c4" category="list-text">請確保 *Site* 資訊正確。從下拉式選單中選擇 *Console agent*。</block>
   <block id="6624948a0e54002a3f1d635263f05a0b" category="list-text">新增 *vCenter IP 位址*、*連接埠*號碼、*vCenter 使用者名稱*和 *vCenter 密碼*。</block>
   <block id="b51a5e0538dbb0bc959f6bf2658efd1a" category="list-text">對於 Google Cloud VMware Engine，請從下拉式選單中選擇 *Project*、*Zone*、*Private cloud* 和 *Subnet*。</block>
   <block id="0cf8f150ece172498b51b76239a2389d" category="list-text">對於 AWS，請提供 VMC 的 *API token* 和 *Long organizational ID*。</block>
@@ -1981,10 +1956,7 @@
   <block id="c10f52436d024067a59463c5ea0c9966" category="list-text">另一個採用本地 NFS 和/或 VMFS （iSCSI/FC） 的 VMware 環境，配備 ONTAP 儲存設備</block>
   <block id="562e98f7c1898c8d6ea19c51f719228b" category="list-text">另一個基於本機 NFS 的 VMware 環境，配備 ONTAP 儲存設備；或一個本機 FC/iSCSI VMFS 環境</block>
   <block id="08ec25be97389edab02b4e5cbdc8edb5" category="section-title">授權選項</block>
-  <block id="2e9455096be8b4965cdbde5e2161731b" category="paragraph">您可以使用以下授權選項：</block>
   <block id="45be3177175ff486efed8b44ba90e43d" category="paragraph">或者，從 NetApp Disaster Recovery 選單中選取 *View payment methods*。</block>
-  <block id="913e2efda8033c4d362537a49d9ee67b" category="section-title">將授權新增至 NetApp Console</block>
-  <block id="18f9f0670619f2309b415af512fe847c" category="list-text">如果您尚未新增 NetApp Console 代理程式，請新增一個。如需詳細資訊，請參閱<block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>。</block>
   <block id="e6d3951614e88937cbc3d9b3798d1c60" category="paragraph">當您將 NetApp Disaster Recovery 與 Google Cloud VMware Engine 和 Google Cloud NetApp Volumes 結合使用時，請確保設定正確的權限並審查以下注意事項。</block>
   <block id="1dc05b055f10ad30a0ff313460b26634" category="list-text">請聯絡 Google SRE 團隊，將以下內容新增至允許清單：</block>
   <block id="1a72702bea711f39b088ed0d4020a87c" category="paragraph">這些先決條件適用於 ONTAP 和 Amazon FSx for NetApp ONTAP 執行個體。</block>
@@ -2060,10 +2032,6 @@
   <block id="5a29a9fc808b533ac3b2f4df76c93e8b" category="paragraph">對於 Kubernetes 工作負載，Disaster Recovery 可保護透過 NetApp Trident on ONTAP 儲存設備佈建的持續性 Volume。</block>
   <block id="a153862bfd0588d7dc0f9a29fa98f22a" category="section-title">授權與成本</block>
   <block id="7695f18938c37b2aabf318dde48840c1" category="paragraph-title">災難恢復有哪些授權選項？</block>
-  <block id="18a592d2cf2780535a0976d232a6b68d" category="paragraph">災難恢復提供以下授權選項：</block>
-  <block id="31199494c34737143146e2cf1a74b417" category="list-text">30 天免費試用（試用期間不設容量限制）</block>
-  <block id="b99c57be085b04f4f2f1b3ce0008c1e1" category="list-text">透過 Amazon Web Services （AWS） Marketplace、Azure Marketplace 或 Google Cloud Marketplace 隨用隨付 （PAYGO） 訂閱</block>
-  <block id="a71c98e80ca40a1236ab4d4c8e91e837" category="list-text">自帶授權 (BYOL)，即 NetApp 授權文件 (NLF)，您可從 NetApp 銷售代表取得，並使用授權序號在 NetApp Console 中啟動</block>
   <block id="0899260c78c1e54d84e3cf050a8f64e1" category="paragraph">災難恢復費用是根據來源站台上資料存放區的已使用容量計算，前提是至少有一個 VM 或 Kubernetes 資源具有複寫計劃。</block>
   <block id="44023762377876d62f152da635813b23" category="paragraph-title">如果超出容量會發生什麼事？</block>
   <block id="b1cab6c26795bbf5933dd5e1fb5bc234" category="paragraph">對於 BYOL，如果資料超過允許的容量，服務中的作業將受到限制，直到您取得額外的容量授權或在 NetApp Console 中升級授權為止。</block>
@@ -2072,12 +2040,6 @@
   <block id="a7fd20275e66fa4773cec0d049fd6735" category="paragraph">您可以隨時購買授權或訂閱，30 天試用期結束後才會收費。</block>
   <block id="6c00e4926a955219a7e9c10de1457149" category="section-title">支援的環境和基礎架構</block>
   <block id="4514c3f298352ef857a50cd3d57cfd07" category="paragraph-title">災難恢復支援哪些基礎架構拓撲結構？</block>
-  <block id="f10dcf48d56e70a97e57a5179159d52e" category="paragraph">Disaster Recovery 支援下列拓撲：</block>
-  <block id="f0fb78ff06794aa000c885a6cf7cc846" category="list-text">混合雲端災難恢復方案，可將內部部署 VMware 加上 ONTAP 資料中心複寫至基於 VMware Cloud on AWS 或 Amazon Elastic VMware Service (EVS) 和 Amazon FSx for NetApp ONTAP 的 AWS 災難恢復基礎架構</block>
-  <block id="4f59f088502d409238ee98fb167b1627" category="list-text">將內部部署 VMware 加上 ONTAP vCenter 複寫至另一個內部部署 VMware 加上 ONTAP vCenter 的私有雲災難恢復</block>
-  <block id="70cbd6c1eca3ee85af56ee77c142fbbc" category="list-text">雲端災難恢復 （Cloud DR） 可將基於 VMware Cloud on AWS 或 EVS 的 AWS 災難恢復基礎架構複寫到另一個使用 FSx for NetApp ONTAP 的 AWS 災難恢復基礎架構。</block>
-  <block id="e5d74f9defabeca515d32bdc3e6882e0" category="list-text">混合雲端災難恢復方案，將內部部署 VMware 加上 ONTAP 資料中心複寫至以 Google Cloud VMware Engine 和 Google Cloud NetApp Volumes 為基礎的 Google Cloud 災難恢復基礎架構</block>
-  <block id="8b5545289388529be811a17842721533" category="list-text">使用 Trident 管理的 ONTAP 儲存設備在叢集間進行 Kubernetes 到 Kubernetes 災難恢復</block>
   <block id="205c3abce10f4db11d5e7a43071941a3" category="section-title">前提條件和設定</block>
   <block id="bee44633bd765795fd96a89d2ea8d744" category="list-title">使用 NetApp Disaster Recovery 之前必須滿足哪些先決條件？</block>
   <block id="3cc5d65c196d5c02b066a3f38fabc422" category="list-text">所有您希望 NetApp Disaster Recovery 管理的 VMware 叢集都必須使用 ONTAP Volume 來主機您想要保護的任何虛擬機器。</block>
@@ -2352,7 +2314,6 @@
   <block id="efcf3aea6733a7f1535a22c63a31816e" category="section-title">關於災難恢復報告</block>
   <block id="0b3812b60ebe3c1059cea904557f00cb" category="paragraph">在建立災難恢復計畫之前，請先將要保護的站台新增至 NetApp Disaster Recovery。站台是指一組 vCenter 伺服器或 Kubernetes 叢集，無論是位於內部部署或雲端。請同時新增生產站台和災難恢復站台，以便 Disaster Recovery 能夠協調用於恢復的資源。</block>
   <block id="163f4744512c53baf24fa0cfd3a4e497" category="sidebar">所需的 Trident 權限</block>
-  <block id="1153c95a8d407c454fc356499e80ce24" category="paragraph">NetApp Disaster Recovery 提供多種授權選項，包括免費試用、隨用隨付訂閱和自帶授權（BYOL）。在設定災難恢復之前，請確認您的授權模式，以確保服務符合您組織的需求。</block>
   <block id="2f10eb504784057b33920ac8cf9d39bc" category="paragraph">若要登入 NetApp Disaster Recovery，請使用您的 NetApp 支援網站憑證，或使用您的電子郵件地址和密碼註冊 NetApp 雲端登入<block ref="83012c4a40bb3321733997744c83daa9" category="inline-link-rx"></block>。</block>
   <block id="f4040f71a7d553f2519487070892b115" category="section-title">使用者角色</block>
   <block id="6f3015e9c08dbe0a0c048cd314e0e8ea" category="paragraph">在災難恢復中，特定任務需要特定的使用者角色。請確保您已為使用者分配正確的角色。</block>
@@ -2362,7 +2323,6 @@
   <block id="0f90d40f52124cc1ea0fddb212b47ef3" category="inline-image-macro">災難恢復登陸頁面快照</block>
   <block id="10bbb43332175a82cbd613c185c52932" category="paragraph"><block ref="10bbb43332175a82cbd613c185c52932" category="inline-image-macro-rx" type="image"></block></block>
   <block id="61493fb7ce16e72db3c2cf4bb6a2c308" category="paragraph">否則，將顯示災難恢復儀表板。</block>
-  <block id="6f8eac83cd95ea0227f0b0d3e138f4f4" category="list-text">如果您是擁有現有代理程式的主控台使用者，當您選擇 *災難恢復* 時，將顯示有關註冊的訊息。</block>
   <block id="56dba1a0fa6fc2322a683fe201c0ee47" category="inline-image-macro">災難恢復儀表板</block>
   <block id="e21367b623115dc2d573941e82450d18" category="paragraph"><block ref="e21367b623115dc2d573941e82450d18" category="inline-image-macro-rx" type="image"></block></block>
   <block id="d05f28ac4af4437fc2d15ad33f1d60d9" category="paragraph">若要使用 NetApp Disaster Recovery，請先在中斷發生前準備好您的恢復環境，以便能以最少的延遲設定並測試複寫與容錯移轉。</block>
@@ -2381,8 +2341,6 @@
   <block id="70de8fd72044fea5813c432b196646c1" category="paragraph">在設定適用於 Kubernetes 的 NetApp Disaster Recovery 之前，請準備每個 Kubernetes 叢集，以確保其已準備好進行複寫和容錯移轉。保護通常適用於來源叢集和分隔的目的地叢集；請在該對中的每個叢集上完成這些程序。</block>
   <block id="b69b0deae43f067aceec60ca46b81e75" category="paragraph">了解如何設定 NetApp Disaster Recovery，確保您的系統符合成功發現工作負載和設定複寫計劃的要求，以便為故障轉移做好準備。</block>
   <block id="450c303d7338ae99abb9140e57f1802f" category="paragraph">需要擁有_超級管理員_或_組織管理員_角色才能部署 Console 代理程式並指派權限。</block>
-  <block id="4cdcdd6cc684e8847f57a8c461306706" category="inline-link-macro">部署 Console 代理程式</block>
-  <block id="da0194b4447687b49b43d16da4a421bf" category="list-text"><block ref="da0194b4447687b49b43d16da4a421bf" category="inline-link-macro-rx"></block></block>
   <block id="4fbda210d9079288afd6f2ccf0b2fcf4" category="inline-link-macro">審查災難恢復使用者角色，並為需要的使用者指派權限</block>
   <block id="dd112af035097a220b3fd99a9f196044" category="list-text"><block ref="dd112af035097a220b3fd99a9f196044" category="inline-link-macro-rx"></block></block>
   <block id="a3f1443a0df3325eac10e29ebb8e240a" category="list-text"><block ref="a3f1443a0df3325eac10e29ebb8e240a" category="inline-link-macro-rx"></block></block>
@@ -2600,7 +2558,6 @@
   <block id="b3e7dfd83034617a91d5a1be7f74055b" category="paragraph">災難恢復採用 ONTAP SnapMirror 技術，並整合原生 VMware 協調或 Trident Protect 協調，以保護 VMware 虛擬機器及其關聯的磁碟作業系統 "映像" 和 Kubernetes 應用程式，同時保留 ONTAP 的所有儲存效率優勢。災難恢復使用這些技術作為到災難恢復站台的複寫傳輸方式。這使得主要和次要站台都能實現業界最佳的儲存效率（壓縮和重複資料刪除）。</block>
   <block id="3ebbf23ba50e07756ddcd2485d953475" category="inline-image-macro">災難恢復組件示意圖</block>
   <block id="7195ac9dd6e3af45d745246debfba2ad" category="paragraph"><block ref="7195ac9dd6e3af45d745246debfba2ad" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="26c62672aafd61087f3a4d8013891f60" category="paragraph">可透過 NetApp Console 存取災難恢復。</block>
   <block id="c8c4f59956ff43c8a6964b11f5209977" category="section-title">使用災難恢復的效益</block>
   <block id="6cdbd2d48a0f55f24982b20f455a98f9" category="paragraph">災難恢復提供以下優勢：</block>
   <block id="f1db337da3c97e9428faa01903aba903" category="list-text">簡化 vCenter 和 Kubernetes 叢集探索與應用程式恢復的使用者體驗，並支援多個時間點恢復操作。</block>
@@ -2636,7 +2593,6 @@
   <block id="affab1b6367bef4677f496e13e320a3b" category="list-text">*Console 代理程式*：在您的雲端託管網路或內部部署 VMware 環境中執行的輕量級軟體元件。它會與 NetApp Console 通訊，並管理內部部署環境與災難恢復站台之間的資料複寫。Console 代理程式安裝在您 VMware 環境中的虛擬機器上。對於 Kubernetes 工作負載，Console 代理程式會以相同的方式與您的 Kubernetes 叢集通訊。</block>
   <block id="38da94d06a2516162e196e50c78a73d9" category="list-text">*ONTAP 儲存設備叢集*：ONTAP 儲存設備叢集是託管 VMware 和 Kubernetes 工作負載的主儲存設備系統。ONTAP 儲存設備叢集為您的災難恢復計畫提供基礎儲存設備基礎架構。災難恢復使用 ONTAP 儲存設備 API 來管理 ONTAP 儲存設備叢集，例如內部部署陣列，以及雲端型解決方案，例如 Amazon FSx for NetApp ONTAP。</block>
   <block id="0c1213ffb07f9b928d8aedc30d8bf471" category="list-text">*Kubernetes 叢集和 Trident Protect*：對於 Kubernetes 工作負載，Trident Protect 會安裝並註冊在災難恢復所保護的每個 Kubernetes 叢集上。當您將 Kubernetes 叢集新增為站台時，災難恢復會引導您在該叢集上安裝並註冊 Trident Protect。</block>
-  <block id="2ddcc8847b5d667aca3c682fd84e8ab5" category="paragraph">*支援的資料儲存類型* 災難恢復支援以下資料儲存類型：</block>
   <block id="4a4990a1d1ce4f6aa98a5970e47892fe" category="section-title">可能對您災難恢復有幫助的術語</block>
   <block id="2b5f8dc54747bbcb48284f133ee43118" category="list-text">*恢復時間目標（RTO）*：可接受從災難中恢復的最長時間。RTO 定義於複寫計畫中，是指容錯移轉至災難恢復站台並重新啟動所有虛擬機器或應用程式所需的時間。</block>
   <block id="11e8ef6c745ec09d5f1b66d18a48f56f" category="list-text">*資源群組*：一種邏輯 Container，可讓您將多個虛擬機器、資料儲存或 Kubernetes 資源作為單一單位進行管理。一個虛擬機器一次只能屬於一個資源群組。您可以為每個想要保護的應用程式或工作負載建立一個資源群組。</block>
@@ -2644,17 +2600,12 @@
   <block id="4bc0149c14bb098f71ef5223e8bf8967" category="list-text">*AppVault*：對於 Kubernetes 工作負載，這是 Trident Protect 儲存 Kubernetes 保護資料的雲端儲存目標。</block>
   <block id="4868d3cc9d57f4fa3f38e116296c33f2" category="list-text">*Trident Protect*：災難恢復用來保護 Kubernetes 應用程式的 NetApp 軟體。</block>
   <block id="ac32900816922433dd79b8dfab98773d" category="admonition">災難恢復費用是根據來源站台的已用容量計算，前提是至少有一個虛擬機器或 Kubernetes 資源具有複寫計畫。容錯移轉資料存放區的容量不包含在容量配額中。對於 BYOL，如果資料超過允許的容量，服務中的作業將受到限制，直到您取得額外的容量授權或在 NetApp Console 中升級授權為止。</block>
-  <block id="040135b2aea8a04d62313bbc320b8d55" category="paragraph">您可以免費試用災難恢復 30 天。</block>
-  <block id="629e624050996eb9893fab04112fc5d1" category="list-text">設定代理程式後，在災難恢復活動網頁上，新增代理程式的按鈕會變成開始免費試用的按鈕。選擇 *開始免費試用*。</block>
   <block id="bc1f048efb876e6a8ce5dbc5b2178c3b" category="list-text">在災難恢復中，您會看到一則訊息，提示免費試用即將到期。在該訊息中，選取 *訂閱或購買授權*。</block>
   <block id="922c5ad30f74d1c9f134632a78df9c2c" category="inline-image-macro">災難恢復付款方式頁面</block>
   <block id="3342637494bc433f5a7e7fba604b94c1" category="paragraph"><block ref="3342637494bc433f5a7e7fba604b94c1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="04ed2baccb6dec97834349b029ac8a51" category="list-text">使用 AWS Marketplace 或 Microsoft Azure Marketplace 訂閱 *災難恢復*。</block>
   <block id="fd2a626401c2e15e26521be5a7e55b2b" category="list-text">返回災難恢復時，會顯示一則訊息，表示您已訂閱。</block>
-  <block id="d379bb953a69c65ca9d7f48bc924992b" category="paragraph">向 NetApp 銷售代表購買災難恢復授權後，您可以在主控台中管理該授權。</block>
-  <block id="1b96a4608beae42037643e35398a5313" category="paragraph">如果您的授權期限即將到期，或者您的授權容量即將達到上限，您將在災難恢復使用者介面中收到通知。您可以在災難恢復授權到期前進行更新，以確保服務使用不中斷。</block>
   <block id="28bf04e21fb850e954d526bd268d842f" category="list-text">在災難恢復中，選擇 *免費試用 - 檢視詳細資料*。</block>
-  <block id="29150f7c150eaf7247c3c292da046de4" category="admonition">如果您結束免費試用，未要求刪除資料，且未購買授權或訂閱，則災難恢復將在免費試用結束後 60 天刪除您的所有資料。</block>
   <block id="99255c13806e43432065bf3dd8a9368b" category="inline-link-macro">災難恢復中的使用者角色和權限</block>
   <block id="edc1dc1c1df523fea9026624a6ab85a4" category="paragraph">如需詳細資訊，請參閱： * <block ref="332808829814672723b8080b2ce18de0" category="inline-link-macro-rx"></block> * <block ref="ac8a9d8d6bca78a52bdf47d9949c1df4" category="inline-link-macro-rx"></block></block>
   <block id="bd7fdc978e681b03bf252c285e7a6561" category="summary">在使用 NetApp Disaster Recovery 之前，請確保您的環境符合 ONTAP 儲存設備、VMware vCenter 叢集或 Kubernetes 叢集，以及 NetApp Console 的要求。</block>
@@ -2682,8 +2633,6 @@
   <block id="8974a045d9bb4f56a26bf557e25bd2e4" category="list-text">*VMware Cloud for AWS*：支援在單一可用區或雙可用區擴充叢集 SDDC 環境中部署。災難恢復僅支援 VMware Cloud on AWS 的單一可用區 SDDC 部署。</block>
   <block id="b955e97b8a24fe3b20feff8ac88fdc87" category="list-text">*AWS FSx for NetApp ONTAP*：當 Amazon FSx for NetApp ONTAP 部署在多可用區（multi-AZ）組態中時，每個 Volume 都由一個 FSx for ONTAP 檔案系統擁有，資料會鏡像到第二個檔案系統。FSx for ONTAP 可以部署在單一可用區（single-AZ）或多可用區（multi-AZ）組態中。災難恢復支援這兩種部署模型。</block>
   <block id="840ab54c40d4e930de26a0684043267a" category="paragraph">若要使用 AWS 設定本地到雲端的災難恢復保護，您需要設定以下內容：</block>
-  <block id="be28b3eae0b0493a4f8536cf4d022446" category="paragraph">您可以使用災難恢復來保護託管在一個或多個 vCenter 叢集上的 VMware VM，方法是將 VM 資料存放區複寫到同一個私有資料中心，或是遠端私有或共置資料中心內的另一個 vCenter 叢集。</block>
-  <block id="676208f02b89495693f32fd633eece57" category="paragraph">在設定內部部署到內部部署保護的災難恢復之前，請確保滿足以下要求：</block>
   <block id="d95de7a089ea24ce830b5161368fae68" category="list-text">檢閱災難恢復所需的 <block ref="e2308177194cd3965bd843f87b9fd0f9" category="inline-link-macro-rx"></block>。</block>
   <block id="26c6b1beb8bf126c62721ebfc78169c0" category="paragraph">設定 Proxy 時，災難恢復會嘗試直接與 VMware 或 ONTAP 通訊，如果直接通訊失敗，則會使用已設定的 Proxy。</block>
   <block id="7a3080d8083721a4428867c33f09266c" category="paragraph">災難恢復 Proxy 實作需要控制台代理程式與任何 vCenter 伺服器和 ONTAP 陣列之間使用 HTTPS 協定進行連接埠 443 通訊。控制台代理程式內的災難恢復代理程式在執行動作時，會直接與 VMware vSphere、vCenter 伺服器或 ONTAP 通訊。</block>
@@ -2724,7 +2673,6 @@
   <block id="2baa594a7cfc55ddae8c424f3a887f24" category="list-text">在 NetApp Disaster Recovery 中，選擇 **站台**。</block>
   <block id="bbbae6ae1c0cf05e2f0e2996f3b08b4c" category="inline-image-macro">災難恢復中的操作選單圖示</block>
   <block id="28994a8c48fe2bf36a4513a957172ece" category="list-text">從災難恢復中，選擇 *站台*，在 vCenter 列上選擇 *動作* 選項 <block ref="e565ed5629d6d3091da16ffc9809c326" category="inline-image-macro-rx" type="image"></block>，然後從「動作」功能表中選擇 *重新整理*，以重新整理災難恢復中的 FSx 探索。</block>
-  <block id="7613a19a07731d7fd5f534ad90af4ebd" category="summary">NetApp Disaster Recovery 是一項雲端型的災難恢復服務，可自動執行災難恢復工作流程。使用 NetApp Disaster Recovery，您可以將執行 ONTAP 儲存設備的內部部署 VMware 和 Kubernetes 工作負載複寫到災難恢復站台。</block>
   <block id="20ef1f208976ddf53dfb65ed0d366bac" category="paragraph">此災難恢復版本包含以下更新：</block>
   <block id="94ab25f2fde76dff0273681548c33ef0" category="paragraph">災難恢復先決條件資訊已更新。</block>
   <block id="64c35d5206499e8e82984bef8979d7fa" category="paragraph">請參閱<block ref="652f2d7cb27b588f621cf9ffbc89d796" category="inline-link-rx"></block>。</block>
@@ -2831,7 +2779,6 @@
   <block id="6c6def1e063357d2dbcb737904433f45" category="paragraph">版本 4.3.9</block>
   <block id="6c0cf6e0bcdd11f211b4e682480a409b" category="summary">監控 NetApp Disaster Recovery 中的作業，以檢視其歷史記錄、稽核使用者操作，並追蹤可能有問題或逾時的操作。</block>
   <block id="a0b10368604904a36461ecb27e11a658" category="section-title">關於工作監控</block>
-  <block id="8dec9ccdd6e1ed3c94d0a2f1aa6d21a8" category="paragraph">如果您重新執行失敗、取消或逾時的探索、重新同步、法規遵循、保護、複寫計畫或備份保留作業，Disaster Recovery 會將重新執行註冊為新作業，並記錄啟動作業的使用者，以便您可以查看每個行動的執行者。容錯回復、容錯移轉和移轉作業的重新執行會列在原始作業下，且不會列出啟動重新執行的使用者。</block>
   <block id="f93bdc0664253a11e5d06cbc704f8d85" category="paragraph">如果正在進行或已排隊的作業卡住，或者您需要優先處理待處理的操作，您可以取消該作業。</block>
   <block id="d89601481d21a5b4c57d9d0c59bcbce3" category="list-text">選擇行動選單，然後選擇**取消作業**。</block>
   <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
@@ -2841,4 +2788,103 @@
   <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
   <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登入憑證令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
+  <block id="f13aed3964a0371746c2a054656f6420" category="paragraph">請參閱<block ref="d0395d1fb115a267901c073fea31d874" category="inline-link-rx"></block>。</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console 本地支援</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery 現在受 NetApp Console local 支援。NetApp Console local 運作於您自己的基礎架構中，因此您的團隊可以控制部署、連線和日常營運。</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">使用 NetApp Console local，您可以執行內部部署到內部部署的災難恢復，而無需部署 Console 代理程式。</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">本機安裝 NetApp Console</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">若要開始使用 NetApp Console 本機，請參閱 <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>。如需災難恢復的特定需求，請參閱 <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>。</block>
+  <block id="c2d8f1f2e36bbcafe53cc8aee90f8536" category="paragraph">對於 NetApp Console ，災難恢復支援內部部署和雲端組態。對於 NetApp Console 本機，災難恢復僅支援內部部署到內部部署的組態。</block>
+  <block id="ac0b26af8b3c6639ca6d84d07ac72f2a" category="paragraph">災難恢復支援兩種授權選項：</block>
+  <block id="d252b2ab6cce141bf63dd91165dd568f" category="list-text">來自大型公有雲市場的隨用隨付（PAYGO）訂閱，僅適用於 NetApp Console 部署。</block>
+  <block id="0b72febea5b095cafae2a57ed2353c4b" category="list-text">自帶授權（BYOL），這是一種 NetApp 授權檔案（NLF），您可以從您的 NetApp 銷售代表處取得，並在 NetApp Console 中使用授權序號來啟動。NetApp Console 本機部署需要 BYOL 授權。它們也適用於 NetApp Console 部署。</block>
+  <block id="100afff161a9e62dad2e85bb16c934ac" category="paragraph">災難恢復另外提供 30 天的免費試用。試用期間不設容量限制。</block>
+  <block id="dc835a08f58ee213076b93a0a17e8fe3" category="paragraph">NetApp Console 部署中的災難恢復支援下列拓撲：</block>
+  <block id="b962440bf4e8b872d9046b277e8b8f79" category="list-text">混合雲端災難恢復，可將內部部署 VMware 加上 ONTAP 資料中心複寫至基於 VMware Cloud on AWS 或 Amazon Elastic VMware Service （EVS） 和 Amazon FSx for NetApp ONTAP 的 AWS 災難恢復基礎架構</block>
+  <block id="3b8bef1974cbff1494a69576761cf8c1" category="list-text">將內部部署 VMware 加上 ONTAP vCenter 複寫至另一個內部部署 VMware 加上 ONTAP vCenter 的私有雲災難恢復</block>
+  <block id="9573d329d9097873f350c9c058d85a5a" category="list-text">雲端災難恢復，可使用 FSx for NetApp ONTAP 將以 VMware Cloud on AWS 或 EVS 為基礎的 AWS 災難恢復基礎架構複寫至另一個以 AWS 為基礎的災難恢復基礎架構</block>
+  <block id="e8412bb08982f4c000416944be233d55" category="list-text">將內部部署 VMware 與 ONTAP 資料中心複寫至以 Google Cloud VMware Engine 和 Google Cloud NetApp Volumes 為基礎之 Google Cloud DR 基礎架構的混合雲災難恢復</block>
+  <block id="ba1e06615791b887f7fd702525348a7b" category="list-text">使用 Trident 代管的 ONTAP 儲存設備在叢集之間的 Kubernetes 到 Kubernetes 災難恢復</block>
+  <block id="534ab8f55dc074f8cd3ff5193c927b01" category="paragraph">對於 NetApp Console 本機，災難恢復僅支援內部部署到內部部署的災難恢復。</block>
+  <block id="2083b404f0ed0d5cbe5eeeec79d545a4" category="admonition">NetApp Console 本機部署不需要 Console 代理程式。</block>
+  <block id="40dbd93fa08359b0c339b8d665f8095c" category="paragraph">災難恢復可透過 NetApp Console 和 NetApp Console 本機存取。</block>
+  <block id="57a99b50e75305b46dcbea508b9a388b" category="inline-link-macro">NetApp Console 本機</block>
+  <block id="cef69d06c6e765fa50ef6019a6e972f8" category="paragraph">深入瞭解<block ref="464d85c510216260a3e5151d59092e5c" category="inline-link-rx"></block>和<block ref="bc0a70793acb69f0dc98d3057d1ff8b3" category="inline-link-macro-rx"></block>。</block>
+  <block id="c5f2d4115d3773cad1bba606edadae47" category="list-text">自帶授權（BYOL），這是一種 NetApp 授權檔案（NLF），您可以從您的 NetApp 銷售代表處取得。您可以使用授權序號在 NetApp Console 中啟動 BYOL。對於本機 NetApp Console，您必須使用 BYOL 授權。</block>
+  <block id="17a9b7569335c45c1d2c2262bd629b4c" category="paragraph">所有 NetApp 資料服務的授權均透過 NetApp Console 或 NetApp Console local 中的訂閱進行代管。設定好 BYOL 後，您可以在 Console 中看到該服務的作用中授權。</block>
+  <block id="a2cb0851bf196f60e80d63be63a3ec9d" category="paragraph">*NetApp Console 本機*：災難恢復也可以透過 NetApp Console 本機使用，其在您自己的基礎架構中執行，用於內部部署到內部部署的災難恢復組態。</block>
+  <block id="314d3bffe9ee808d5e0a09ff99baabf1" category="admonition">使用本機 NetApp Console 進行災難恢復不需要 Console 代理程式。</block>
+  <block id="2c88cce0ca0f3aa15a0621daec1ca9e5" category="paragraph">*支援的資料儲存類型*</block>
+  <block id="48d4039cbfeed202a576fb2dbb8ed888" category="paragraph">災難恢復支援以下資料儲存類型：</block>
+  <block id="b0c05f527708a61cd059fe6e97654d1e" category="paragraph">NetApp Disaster Recovery 提供多種授權選項，包括免費試用、隨用隨付訂閱和自備授權（BYOL）。在設定災難恢復之前，請確認您的授權模式，以確保服務符合您組織的需求，尤其是在使用需要 BYOL 授權的本機 NetApp Console 時。</block>
+  <block id="ef540dd11711f2a218d1a840ebf48959" category="paragraph">災難恢復提供<block ref="ba06a015326ce14d4153c9971bf23745" category="inline-xref-macro-rx"></block>。試用期結束後，您必須購買授權，才能繼續在 NetApp Console 或 NetApp Console local 中使用災難恢復。您可以使用以下授權選項：</block>
+  <block id="82060d81b7ce43c57280e879899f9a2c" category="cell">授權類型</block>
+  <block id="4b7cdf097b91a67f73b507e6770c8406" category="cell">適用性</block>
+  <block id="ed5b6a36bbbcba83deb3dfc122b04253" category="inline-link-macro">*自備授權（BYOL）*</block>
+  <block id="6271855d90cbb7b259db8d1f93237323" category="cell"><block ref="6271855d90cbb7b259db8d1f93237323" category="inline-link-macro-rx"></block></block>
+  <block id="417e8a91698594f302065eac21bfd1f9" category="cell">向您的 NetApp 銷售代表取得 NetApp 授權檔案（NLF）。您可以使用授權序號在 NetApp Console 或 NetApp Console 本機中啟動 BYOL。</block>
+  <block id="20cdb41f1bb51c10d3ed003909d303da" category="inline-link-macro">*隨用隨付（PAYGO）*</block>
+  <block id="7eaeba913ac347ca089ed26c71acffc9" category="cell"><block ref="7eaeba913ac347ca089ed26c71acffc9" category="inline-link-macro-rx"></block></block>
+  <block id="35a5c0cb6ec5c6f60415635d2dec15a5" category="cell">從大型公有雲市場（例如 AWS Marketplace）購買授權。</block>
+  <block id="b4e0cdbc7d41201bb3086ca3ba679083" category="list-text">僅限 NetApp Console</block>
+  <block id="8b5c65bab842a91a05b217d954ed31d5" category="section-title">費用如何計算</block>
+  <block id="3c31c5ebf7b4127e7f163232b968f5c9" category="section-title">授權到期後的服務可用度</block>
+  <block id="1c55481cd2b9d86b17915b83fd49e970" category="paragraph">在您的授權過期或免費試用過期後，您對災難恢復的存取將受到限制。僅支援下列操作：</block>
+  <block id="8ebc94be462a653f3870a3588090745d" category="paragraph">試用期結束後，若要繼續使用，您需要購買 BYOL 授權或 PAYGO 訂閱。您可以隨時取得授權，在試用期結束前不會向您收取費用。</block>
+  <block id="16ef4a87e21e8a235364a607f1df9536" category="list-title">啟動免費試用</block>
+  <block id="f2f1f584b454558dcb955fbe0bee10dd" category="list-text">對於 NetApp Console，登入<block ref="d6205946f936217747639e85e1340e8f" category="inline-link-rx"></block>。對於 NetApp Console 本機，登入您的 NetApp Console 本機執行個體。</block>
+  <block id="03ceb02007c09936663d7a2b7cac305e" category="list-text">從左側導覽列選擇 *保護* &gt; *災難恢復*。</block>
+  <block id="b1251cf8ae4d48629faad38d9360db4d" category="list-text">對於 NetApp Console 本機，無需控制台代理程式；請跳至下一步。對於 NetApp Console，您必須新增控制台代理程式。若要了解如何操作，請參閱<block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>。</block>
+  <block id="923e7d6625e3195be71e6fd5a714799d" category="list-text">選擇 *開始免費試用*。</block>
+  <block id="3e582774f9cd9bc5f1b45009cca9d93d" category="paragraph">試用期會在 30 天後自動到期，但您可以選擇提前結束。展開說明以了解操作方法。</block>
+  <block id="b7c8def6f42594b7f78249a7f45fa58d" category="example-title">結束試用</block>
+  <block id="455059888906ddd6c1b960aa0a3ca425" category="admonition">如果您在未購買授權或訂閱，且未要求刪除資料的情況下結束免費試用，災難恢復會在免費試用結束後 60 天刪除您的所有資料。</block>
+  <block id="3b32ccaa0766722aa2afed59d3051ca8" category="section-title">購買授權</block>
+  <block id="22d5f044a9413aed0f8e3207e27ddf24" category="paragraph">免費試用結束後，您可以向 NetApp 購買授權，或透過市場訂閱。</block>
+  <block id="d7e85e2b1d9e93f27a3a5e1f9ba5b785" category="paragraph">若要將災難恢復與 NetApp Console 本機一起使用，您必須使用 BYOL 授權；對於 NetApp Console，您可以使用 PAYGO 或 BYOL 授權。</block>
+  <block id="de98ec0b0b396f2b7c6162c4e6caf3bf" category="section-title">透過 NetApp 購買 BYOL 授權</block>
+  <block id="15dbb503d369b2e9ff77cf027e8da021" category="paragraph">使用 BYOL 授權，您可以透過 NetApp 銷售代表購買授權。您將獲得一個 NetApp 授權檔案（NLF），並將其新增至 NetApp Console。一個</block>
+  <block id="81a633176c6e8ae0758ae4c7aeb3b923" category="paragraph">您可以使用 NetApp Console 或 NetApp Console 本機部署來管理自帶授權 （BYOL） 授權。您可以從 Console 新增授權、更新現有授權，以及檢視授權狀態。</block>
+  <block id="053b4884f108724f51751445f3fa132f" category="inline-link">了解如何新增授權</block>
+  <block id="ecc3952d3e2cfa4951474032864c7c9a" category="paragraph"><block ref="b3309669576eb9e10c25cb147fe4e7a8" category="inline-link-rx"></block>。</block>
+  <block id="dfc06e7b417dee20fb606347df256beb" category="section-title">購買市場授權</block>
+  <block id="f72d1dfcc65c128e22c9723657cfdbae" category="paragraph">您可以透過大型公有雲市場購買 PAYGO 授權，通常期限為一年。</block>
+  <block id="fc9b0f2612b82b58817b878a7ba282c6" category="section-title">更新您的授權</block>
+  <block id="c2d85c4c8db43a93576ea92acc2d6f3b" category="paragraph">請確保您的授權保持最新狀態，以維持對災難恢復的存取，並讓您的災難恢復計畫保持作用中。如果您的授權即將到期，或者您的授權容量即將達到上限，您將在災難恢復 UI 中收到通知。請在到期前更新您的災難恢復授權，以免服務中斷。</block>
+  <block id="aa64dc71c64e0be56e2d4abc8225c7da" category="inline-link-macro">在 NetApp Console 中更新授權</block>
+  <block id="2f1949b43df2bb90b45f2f39c2357446" category="paragraph">如需詳細資訊，請參閱 <block ref="6717104b73d74adecd2c5efb9cfe3704" category="inline-link-macro-rx"></block>。</block>
+  <block id="1a64901c54ab09814efdf25e5f43e721" category="inline-link-macro">了解 Licenses and subscriptions</block>
+  <block id="09c95fc58e886ec55bd53679d13e53ae" category="list-text"><block ref="09c95fc58e886ec55bd53679d13e53ae" category="inline-link-macro-rx"></block></block>
+  <block id="73178f0d72f286f8510afcca8579d206" category="inline-link-macro">AWS 市場中的 NetApp Intelligent Services</block>
+  <block id="0f1c5ac24d1efc971a6a61384a106a64" category="list-text"><block ref="0f1c5ac24d1efc971a6a61384a106a64" category="inline-link-macro-rx"></block></block>
+  <block id="3e66ec1f5b33024ed80b171a0a7ee96c" category="inline-link-macro">Azure 市場中的 NetApp Intelligent Services</block>
+  <block id="5cef394d7d34ad42b1cf10054acf031e" category="list-text"><block ref="5cef394d7d34ad42b1cf10054acf031e" category="inline-link-macro-rx"></block></block>
+  <block id="6dd9227b7da29aa389779a0035081009" category="list-text">對於 NetApp Console，如果您尚未新增 Console 代理程式，請新增一個。如需詳細資訊，請參閱<block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>。如果您是擁有現有代理程式的 NetApp Console 使用者，當您選擇 *災難恢復* 時，會出現關於註冊的訊息。</block>
+  <block id="0d5b5e1d05c802255412c8cb84345223" category="paragraph">請注意，對於 NetApp Console 本機，僅支援內部部署到內部部署的恢復。</block>
+  <block id="a02b3c99955506186f484045d87a01da" category="admonition">對於本機 NetApp Console，不需要 Console 代理程式。</block>
+  <block id="35b2c01bb23ae1ad36d58866fe81649b" category="inline-link-macro">若要在 NetApp Console 中進行災難恢復，請部署 Console 代理程式</block>
+  <block id="762889fd410498432eff50b906199019" category="list-text"><block ref="762889fd410498432eff50b906199019" category="inline-link-macro-rx"></block></block>
+  <block id="a326861cf2daf2a229a70baee290f7bd" category="paragraph">您可以使用災難恢復，透過將 VM 資料儲存複寫到同一個私有資料中心，或是遠端私有或主機代管資料中心內的另一個 vCenter 叢集，來保護託管在一個或多個 vCenter 叢集上的 VMware 虛擬機器。對於 NetApp Console 中的內部部署對內部部署情況，請在其中一個實體站台安裝 Console 代理程式。</block>
+  <block id="fb5b8fe22aa600b5a08ff7aede291552" category="paragraph">在 NetApp Console 或 NetApp Console 本機中為內部部署到內部部署保護設定災難恢復之前，請確保符合下列需求：</block>
+  <block id="74c7cb96f7791a12c61d034d209367f5" category="doc">了解 NetApp Disaster Recovery 針對本機 NetApp Console 的恢復效能</block>
+  <block id="a3a67ae20d8a4fe77f1edc191eb9aed0" category="section-title">VMware 效能</block>
+  <block id="5b977a6e79c3d527a2a69abad3573c76" category="paragraph">| 規模 | 租戶運作作業容量 | 每個方案的虛擬機器數量 | - | - | - | | 小型 | 20 | 100 | 中型 | 30 | 125 | 大型 | 50 | 200</block>
+  <block id="57363f0cf10fa9b37669f212d13dfb94" category="paragraph">| 規模 | 租戶執行作業容量 | 每個方案的應用程式數量 | - | - | - | | 小型 | 20 | 6 | 中型 | 30 | 6 | 大型 | 50 | 6</block>
+  <block id="d8ac9aa3a6ff5f30c1ff5c326392453c" category="section-title">其他說明</block>
+  <block id="a73c68929b931b5d0d18cf50d28e7b03" category="paragraph">備份間隔：至少 30 分鐘。法規遵循間隔：至少 30 分鐘。探索間隔：30 分鐘可接受。每個資料儲存區的虛擬機器：20 到 30。如果是 VmWare，最多 4 個 RG，如果是 Kubernetes，則為 6 個 RGS/Apps</block>
+  <block id="b4755c82db73f995e7a3eda48c8a7bdc" category="admonition">對於 NetApp Console 本機，不需要 Console 代理程式。</block>
+  <block id="7b365f7318eca89ab30730564abeefd8" category="list-text">對於 NetApp Console 部署，在 NetApp Console 代理程式中，使用雲端供應商的連線選項，連接到 Console 代理程式執行所在的 Linux VM，使用 <block ref="8a101e578f40cd60390b7bf862cd4130" prefix=" " category="inline-code"></block> 命令重新啟動「occm」服務。</block>
+  <block id="fae3c6252c61ece93e3614516d5df35c" category="section-title">NetApp Console 本機的限制</block>
+  <block id="a3cf0a0eb3db8544cd7cba72c0419caa" category="list-text">NetApp Console 本機部署不支援電子郵件通知。</block>
+  <block id="99378ea8ea9ff1335ada3b55941c6a1f" category="list-text">僅支援內部部署至內部部署的災難恢復。</block>
+  <block id="148403535d22b6215b9f3645cb88f579" category="list-text">您必須為本機 NetApp Console 使用自備授權（BYOL）。</block>
+  <block id="eb1bf5842214c9e4b14cc380d00feebb" category="summary">NetApp Disaster Recovery 是一項雲端型災難恢復服務，可自動執行災難恢復工作流程。透過 NetApp Disaster Recovery，您可以將在 ONTAP 儲存設備上執行的內部部署 VMware 和 Kubernetes 應用程式複寫到災難恢復站台。</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026 年 12 月 01 日</block>
+  <block id="5a333e095a922b58c4ae93e0731a100b" category="admonition">對於 VMware 工作負載，來源虛擬機器的媒體存取控制（MAC）位址在容錯移轉和容錯回復時保持不變。</block>
+  <block id="4751b0976567cb6da422686ed1082ab0" category="paragraph">如果您重新執行失敗、已取消或逾時的探索、重新同步、法規遵循、保護、複寫計畫或備份保留作業，災難恢復會將重新執行註冊為新作業。對於未經遮蔽的請求，作業會識別啟動重新執行的使用者，以便您查看執行行動的人員。容錯回復、容錯移轉和移轉作業的重新執行會列在原始作業下，且不會列出啟動重新執行的使用者。</block>
+  <block id="9564e2eb626a761efd252447d48361af" category="admonition">對於 NetApp Console，請確保來源和目的地都使用相同的 NetApp Console 代理程式。</block>
+  <block id="b5fa267b29c3469032bb95088d66d563" category="list-text">請確保 *站台* 正確。針對 NetApp Console，請從下拉式選單中選擇 *Console 代理程式*。</block>
+  <block id="3303dccb394959021ffcec8b49d1bf9a" category="list-text">請為 AppVault 輸入 *名稱*。</block>
+  <block id="94ec453f75ccc735a44d8738e14718e4" category="list-text">對於 NetApp Console 部署，請選擇 AppVault 應連線的 *Console 代理程式*。對於本機 NetApp Console，不需要 Console 代理程式。</block>
+  <block id="f3d976799ce3c0991c9700c16f76085e" category="list-text">對於 NetApp Console 部署，請選擇 AppVault 應連接的 *Console 代理程式*。</block>
 </blocks>

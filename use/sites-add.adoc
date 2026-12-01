@@ -15,7 +15,7 @@ summary: 在建立災難恢復計畫之前，您需要將主要站台和目標�
 在建立災難恢復計畫之前，請先將要保護的站台新增至 NetApp Disaster Recovery。站台是指一組 vCenter 伺服器或 Kubernetes 叢集，無論是位於內部部署或雲端。請同時新增生產站台和災難恢復站台，以便 Disaster Recovery 能夠協調用於恢復的資源。
 
 
-TIP: 請確保來源端和目的端都使用相同的 NetApp Console agent。
+TIP: 對於 NetApp Console，請確保來源和目的地都使用相同的 NetApp Console 代理程式。
 
 *必要的 NetApp Console 角色* 執行此工作需要 Super admin 或 Disaster recovery admin 角色。link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["了解NetApp Disaster Recovery中的使用者角色和權限"^]。link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["了解所有服務的NetApp Console存取角色"^]。
 
@@ -88,7 +88,7 @@ image::site-type-toggle.png[網站類型切換的螢幕擷取畫面]
 
 . 選擇要新增 Kubernetes 叢集的網站。選擇該網站的操作選單，然後選擇 **Add cluster**。
 . 在「網站」頁面中，選擇網站的操作選單，然後選擇 *Add vCenter*。
-. 請確保 *Site* 資訊正確。從下拉式選單中選擇 *Console agent*。
+. 請確保 *站台* 正確。針對 NetApp Console，請從下拉式選單中選擇 *Console 代理程式*。
 . 新增 *vCenter IP 位址*、*連接埠*號碼、*vCenter 使用者名稱*和 *vCenter 密碼*。
 +
 ** 對於 Google Cloud VMware Engine，請從下拉式選單中選擇 *Project*、*Zone*、*Private cloud* 和 *Subnet*。

@@ -109,6 +109,9 @@ summary: NetApp Disaster Recovery是一種基於雲端的災難復原服務​�
 
 
 
+NOTE: 對於 VMware 工作負載，來源虛擬機器的媒體存取控制（MAC）位址在容錯移轉和容錯回復時保持不變。
+
+
 TIP: 對於 VMware 工作負載，在容錯移轉啟動後，您可以在災難恢復站台的 vCenter 中看到已恢復的虛擬機器（虛擬機器、網路和資料存放區）。預設情況下，虛擬機器會恢復至 Workload 資料夾。
 
 [role="tabbed-block"]

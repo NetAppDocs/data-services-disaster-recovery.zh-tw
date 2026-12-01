@@ -110,7 +110,8 @@ TIP: 若要檢視儲存設備類別，請在命名空間上執行 CLI 命令 `ku
 
 . 選擇 *新增 AppVault* 以建立將儲存保護資料的 AppVault。您也可以從「設定」頁面link:task-appvault.html["管理 AppVaults"]。
 +
-.. 輸入 *Name*，然後選擇 AppVault 應連接的 *Console agent*。
+.. 請為 AppVault 輸入 *名稱*。
+.. 對於 NetApp Console 部署，請選擇 AppVault 應連接的 *Console 代理程式*。
 .. 選擇雲端*提供者*來託管 AppVault。
 .. 根據所選供應商，NetApp Disaster Recovery 會填入已配置的雲端訂閱。
 +

@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: release-notes/dr-whats-new.html 
 keywords: disaster recovery, bluexp, disaster recovery, vmware, vcenter, draas, disaster 
-summary: NetApp Disaster Recovery 是一項雲端型的災難恢復服務，可自動執行災難恢復工作流程。使用 NetApp Disaster Recovery，您可以將執行 ONTAP 儲存設備的內部部署 VMware 和 Kubernetes 工作負載複寫到災難恢復站台。 
+summary: NetApp Disaster Recovery 是一項雲端型災難恢復服務，可自動執行災難恢復工作流程。透過 NetApp Disaster Recovery，您可以將在 ONTAP 儲存設備上執行的內部部署 VMware 和 Kubernetes 應用程式複寫到災難恢復站台。 
 ---
 = NetApp Disaster Recovery的新功能
 :hardbreaks:
@@ -13,6 +13,22 @@ summary: NetApp Disaster Recovery 是一項雲端型的災難恢復服務，可�
 
 [role="lead"]
 了解NetApp Disaster Recovery的新功能。
+
+
+
+[[01-december-2026]]
+== 2026 年 12 月 01 日
+
+
+
+[[netapp-console-local-support]]
+=== NetApp Console 本地支援
+
+NetApp Disaster Recovery 現在受 NetApp Console local 支援。NetApp Console local 運作於您自己的基礎架構中，因此您的團隊可以控制部署、連線和日常營運。
+
+使用 NetApp Console local，您可以執行內部部署到內部部署的災難恢復，而無需部署 Console 代理程式。
+
+若要開始使用 NetApp Console 本機，請參閱 link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html["本機安裝 NetApp Console"^]。如需災難恢復的特定需求，請參閱 link:https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-intro.html["了解災難恢復"^]。
 
 
 
@@ -881,7 +897,7 @@ NetApp Disaster Recovery代理實作需要使用 HTTPS 協定在控制台代理�
 
 您可以隨時停止免費試用，也可以等到試用期結束。
 
-看 https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial["結束免費試用"]。
+請參閱 https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial["結束免費試用"]。
 
 
 

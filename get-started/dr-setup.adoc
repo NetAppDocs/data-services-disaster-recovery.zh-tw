@@ -124,9 +124,7 @@ https://www.vmware.com/products/vmc-on-aws.html["AWS 上的 VMware Cloud"^]為 A
 [[private-cloud]]
 == 私有雲
 
-您可以使用災難恢復來保護託管在一個或多個 vCenter 叢集上的 VMware VM，方法是將 VM 資料存放區複寫到同一個私有資料中心，或是遠端私有或共置資料中心內的另一個 vCenter 叢集。
-
-對於本機到本機的情況，請在其中一個實體網站安裝控制台代理程式。
+您可以使用災難恢復，透過將 VM 資料儲存複寫到同一個私有資料中心，或是遠端私有或主機代管資料中心內的另一個 vCenter 叢集，來保護託管在一個或多個 vCenter 叢集上的 VMware 虛擬機器。對於 NetApp Console 中的內部部署對內部部署情況，請在其中一個實體站台安裝 Console 代理程式。
 
 災難恢復支援使用乙太網路和 TCP/IP 進行站台間複寫。確保有足夠的頻寬來支援生產站台虛擬機器的資料變更速率，以便所有變更都能在恢復點目標（RPO）的時間範圍內複寫到災難恢復站台。
 
@@ -135,7 +133,7 @@ https://www.vmware.com/products/vmc-on-aws.html["AWS 上的 VMware Cloud"^]為 A
 [[get-ready-for-on-premises-to-on-premises-protection]]
 === 為本地到本地保護做好準備
 
-在設定內部部署到內部部署保護的災難恢復之前，請確保滿足以下要求：
+在 NetApp Console 或 NetApp Console 本機中為內部部署到內部部署保護設定災難恢復之前，請確保符合下列需求：
 
 * ONTAP儲存
 +

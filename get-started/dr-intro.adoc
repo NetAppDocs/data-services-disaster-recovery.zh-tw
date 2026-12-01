@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: get-started/dr-intro.html 
-keywords: how netapp disaster recovery works, what is disaster recovery, bluexp, vmware, vcenter, draas, replicate, failover, failback, fail over, fail back, vmware cloud, netapp intelligent services, kubernetes, trident protect, openshift 
+keywords: how netapp disaster recovery works, what is disaster recovery, bluexp, vmware, vcenter, draas, replicate, failover, failback, fail over, fail back, vmware cloud, netapp intelligent services, kubernetes, trident protect, openshift, netapp console, netapp console local 
 summary: 雲端災難恢復是一種具有恢復能力且具成本效益的方式，可保護工作負載免受站台中斷和資料毀損事件的影響。透過 NetApp Disaster Recovery，您可以將執行 ONTAP 儲存設備的內部部署 VMware 和 Kubernetes 工作負載複寫到災難恢復站台。VMware 工作負載可以使用 NetApp 雲端儲存複寫到公有雲中的 VMware 軟體定義資料中心，或複寫到另一個具有 ONTAP 儲存設備的內部部署 VMware 環境。 
 ---
 = 了解NetApp Disaster Recovery
@@ -35,13 +35,13 @@ image:../use/evs-console-architecture.png["災難恢復組件示意圖"]
 [[netapp-console]]
 == NetApp Console
 
-可透過 NetApp Console 存取災難恢復。
+災難恢復可透過 NetApp Console 和 NetApp Console 本機存取。
 
 NetApp Console提供企業級跨本機和雲端環境的NetApp儲存和資料服務的集中管理。需要控制台才能存取和使用NetApp資料服務。作為管理介面，它使您能夠從一個介面管理許多儲存資源。控制台管理員可以控制企業內所有系統的儲存和服務的存取。
 
 您無需授權或訂閱即可開始使用 NetApp Console，只有當您需要在雲端部署 Console 代理程式以確保與儲存系統或 NetApp 資料服務的連線時才會產生費用。但是，某些可從 Console 存取的 NetApp 資料服務需要授權或訂閱。
 
-詳細了解 https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html["NetApp Console"]。
+深入瞭解 https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html["NetApp Console"^]和link:https://docs.netapp.com/us-en/console-local/concept-netapp-console-local.html["NetApp Console 本機"^]。
 
 
 
@@ -102,10 +102,10 @@ IMPORTANT: 部分版本包含技術預覽。NetApp 不會對任何預覽的工�
 
 * 註冊 30 天免費試用。
 * 您可以透過 Amazon Web Services （AWS） Marketplace、Azure Marketplace 或 Google Cloud Marketplace 購買隨用隨付 （PAYGO） 訂閱。此授權可讓您購買固定的受保護容量授權，無需任何長期承諾。
-* 自帶授權 (BYOL)，即您從NetApp銷售代表取得的NetApp授權文件 (NLF)。您可以使用許可證序號在NetApp Console中啟動 BYOL。
+* 自帶授權（BYOL），這是一種 NetApp 授權檔案（NLF），您可以從您的 NetApp 銷售代表處取得。您可以使用授權序號在 NetApp Console 中啟動 BYOL。對於本機 NetApp Console，您必須使用 BYOL 授權。
 
 
-所有NetApp資料服務的授權均透過NetApp Console中的訂閱進行管理。設定 BYOL 後，您可以在控制台中看到該服務的有效授權。
+所有 NetApp 資料服務的授權均透過 NetApp Console 或 NetApp Console local 中的訂閱進行代管。設定好 BYOL 後，您可以在 Console 中看到該服務的作用中授權。
 
 災難恢復的授權是根據受保護的 ONTAP Volume 上託管的資料量來計算。此服務透過將受保護的虛擬機器對應至其 vCenter 資料存放區，來決定哪些 Volume 應納入授權考量。每個資料存放區都託管在 ONTAP Volume 或 LUN 上。ONTAP 針對該 Volume 或 LUN 報告的已使用容量將用於決定授權。Kubernetes 工作負載的授權計算方式相同。
 
@@ -154,7 +154,14 @@ image:dr-architecture-diagram-70-2.png["災難恢復服務基礎架構的架構�
 Disaster Recovery 使用以下元件：
 
 * * NetApp Console*：用於管理災難復原計畫的使用者介面。您可以使用NetApp Console在本機和雲端環境中建立和管理複製計畫、資源群組和故障轉移作業。
++
+*NetApp Console 本機*：災難恢復也可以透過 NetApp Console 本機使用，其在您自己的基礎架構中執行，用於內部部署到內部部署的災難恢復組態。
+
 * *Console 代理程式*：在您的雲端託管網路或內部部署 VMware 環境中執行的輕量級軟體元件。它會與 NetApp Console 通訊，並管理內部部署環境與災難恢復站台之間的資料複寫。Console 代理程式安裝在您 VMware 環境中的虛擬機器上。對於 Kubernetes 工作負載，Console 代理程式會以相同的方式與您的 Kubernetes 叢集通訊。
++
+
+NOTE: 使用本機 NetApp Console 進行災難恢復不需要 Console 代理程式。
+
 * *ONTAP 儲存設備叢集*：ONTAP 儲存設備叢集是託管 VMware 和 Kubernetes 工作負載的主儲存設備系統。ONTAP 儲存設備叢集為您的災難恢復計畫提供基礎儲存設備基礎架構。災難恢復使用 ONTAP 儲存設備 API 來管理 ONTAP 儲存設備叢集，例如內部部署陣列，以及雲端型解決方案，例如 Amazon FSx for NetApp ONTAP。
 * *vCenter 伺服器*：VMware vCenter 是您的 VMware 環境的管理伺服器。它管理 ESXi 主機及其相關的資料儲存。控制台代理程式與 VMware vCenter 通信，以管理本機環境和災難復原站點之間的資料複製。這包括將ONTAP LUN 和磁碟區註冊為資料儲存、重新配置虛擬機器以及啟動和停止虛擬機器。
 * *Kubernetes 叢集和 Trident Protect*：對於 Kubernetes 工作負載，Trident Protect 會安裝並註冊在災難恢復所保護的每個 Kubernetes 叢集上。當您將 Kubernetes 叢集新增為站台時，災難恢復會引導您在該叢集上安裝並註冊 Trident Protect。
@@ -189,13 +196,14 @@ Disaster Recovery 使用以下元件：
 [[supported-protection-targets-and-datastore-types]]
 == 支援的保護目標和資料儲存類型
 
-*支援的資料儲存類型* 災難恢復支援以下資料儲存類型：
+*支援的資料儲存類型*
+
+災難恢復支援以下資料儲存類型：
 
 * 託管在ONTAP叢集上的ONTAP FlexVol磁碟區上的 NFS 資料儲存庫。
 * 使用 iSCSI 或 FC 協定的 VMware vSphere 虛擬機器檔案系統 (VMFS) 資料存儲
+* 對於 Kubernetes 工作負載，Disaster Recovery 可保護透過 NetApp Trident on ONTAP 儲存設備佈建的持續性 Volume。
 
-
-對於 Kubernetes 工作負載，Disaster Recovery 可保護透過 NetApp Trident on ONTAP 儲存設備佈建的持續性 Volume。
 
 *支持的保護目標*
 
@@ -214,12 +222,12 @@ Disaster Recovery 使用以下元件：
 
 了解一些與災難復原相關的術語可能會對您有所幫助。
 
+* *AppVault*：對於 Kubernetes 工作負載，這是 Trident Protect 儲存 Kubernetes 保護資料的雲端儲存目標。
 * *資料儲存*：VMware vCenter 資料容器，它使用檔案系統來保存 VMDK 檔案。典型的資料儲存類型是 NFS、VMFS、vSAN 或 vVol。災難復原支援 NFS 和 VMFS 資料儲存。每個 VMware 資料儲存庫都託管在單一ONTAP磁碟區或 LUN 上。災難復原支援位於ONTAP叢集上的FlexVol磁碟區上託管的 NFS 和 VMFS 資料儲存庫。
 * *複製計畫*：一組關於備份頻率以及如何處理故障轉移事件的規則。計劃被指派給一個或多個資源組。
 * *復原點目標 (RPO)*：發生災難時可接受的最大資料遺失量。  RPO 在複製計劃的資料複製頻率或複製計劃中定義。
 * *恢復時間目標（RTO）*：可接受從災難中恢復的最長時間。RTO 定義於複寫計畫中，是指容錯移轉至災難恢復站台並重新啟動所有虛擬機器或應用程式所需的時間。
 * *資源群組*：一種邏輯 Container，可讓您將多個虛擬機器、資料儲存或 Kubernetes 資源作為單一單位進行管理。一個虛擬機器一次只能屬於一個資源群組。您可以為每個想要保護的應用程式或工作負載建立一個資源群組。
 * *站台*：通常與實體資料中心或雲端位置關聯的邏輯 Container，託管一個或多個 vCenter 叢集或 Kubernetes 叢集以及 ONTAP 儲存設備。
-* *AppVault*：對於 Kubernetes 工作負載，這是 Trident Protect 儲存 Kubernetes 保護資料的雲端儲存目標。
 * *Trident Protect*：災難恢復用來保護 Kubernetes 應用程式的 NetApp 軟體。
 
